@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Swapi Info</string>
+    <string name="category_bar">Star Wars Categories</string>
+    <string name="categories_no">No categories found</string>
+    <string name="characters">Characters</string>
+    <string name="categories_no_found">No characters found</string>
+    <string name="character_details">Character details</string>
+    <string name="height">Height</string>
+    <string name="weight">Weight</string>
+    <string name="year_of_birth">Year of birth</string>
+    <string name="eye_color">Eye color</string>
+    <string name="hair_color">Hair color</string>
+    <string name="skin_color">Skin color</string>
+    <string name="appears_films">Appears in films:</string>
+    <string name="sex">Sex: %s</string>
+    <string name="film_detail">Film detail</string>
+    <string name="back">Back</string>
+    <string name="director">Director</string>
+    <string name="producer">Producer</string>
+    <string name="release_date">Release date</string>
+    <string name="introduction">Introduction</string>
+</resources>
